@@ -1,0 +1,79 @@
+Date,SysmonEvent,PowerShellMatches,SecurityMatches,SysmonSnippet
+11/2/2025,5,9,41,"Process terminated:
+RuleName: -
+UtcTime: 2025-11-02 16:46:19.766
+ProcessGuid: {ff3b4157-8ad8-6907-0a04-000000001800}
+ProcessId: 5648
+Image: C:\Wi"
+11/2/2025,1,9,41,"Process Create:
+RuleName: -
+UtcTime: 2025-11-02 16:46:16.380
+ProcessGuid: {ff3b4157-8ad8-6907-0b04-000000001800}
+ProcessId: 5700
+Image: C:\Window"
+11/2/2025,1,9,41,"Process Create:
+RuleName: -
+UtcTime: 2025-11-02 16:46:16.256
+ProcessGuid: {ff3b4157-8ad8-6907-0a04-000000001800}
+ProcessId: 5648
+Image: C:\Window"
+11/2/2025,5,9,41,"Process terminated:
+RuleName: -
+UtcTime: 2025-11-02 16:46:16.050
+ProcessGuid: {ff3b4157-8aab-6907-0804-000000001800}
+ProcessId: 1604
+Image: C:\Wi"
+11/2/2025,1,9,41,"Process Create:
+RuleName: -
+UtcTime: 2025-11-02 16:45:31.844
+ProcessGuid: {ff3b4157-8aab-6907-0904-000000001800}
+ProcessId: 4832
+Image: C:\Window"
+11/2/2025,1,9,41,"Process Create:
+RuleName: -
+UtcTime: 2025-11-02 16:45:31.416
+ProcessGuid: {ff3b4157-8aab-6907-0804-000000001800}
+ProcessId: 1604
+Image: C:\Window"
+11/1/2025,5,6,59,"Process terminated:
+RuleName: -
+UtcTime: 2025-11-02 06:15:26.280
+ProcessGuid: {ff3b4157-f6fc-6906-bf02-000000001800}
+ProcessId: 5188
+Image: C:\Wi"
+11/1/2025,1,6,59,"Process Create:
+RuleName: -
+UtcTime: 2025-11-02 06:15:24.216
+ProcessGuid: {ff3b4157-f6fc-6906-c002-000000001800}
+ProcessId: 2700
+Image: C:\Window"
+11/1/2025,1,6,59,"Process Create:
+RuleName: -
+UtcTime: 2025-11-02 06:15:24.160
+ProcessGuid: {ff3b4157-f6fc-6906-bf02-000000001800}
+ProcessId: 5188
+Image: C:\Window"
+11/1/2025,5,6,59,"Process terminated:
+RuleName: -
+UtcTime: 2025-11-02 06:15:23.880
+ProcessGuid: {ff3b4157-f6ec-6906-bd02-000000001800}
+ProcessId: 5396
+Image: C:\Wi"
+11/1/2025,1,6,59,"Process Create:
+RuleName: -
+UtcTime: 2025-11-02 06:15:09.204
+ProcessGuid: {ff3b4157-f6ed-6906-be02-000000001800}
+ProcessId: 5352
+Image: C:\Window"
+11/1/2025,1,6,59,"Process Create:
+RuleName: -
+UtcTime: 2025-11-02 06:15:08.954
+ProcessGuid: {ff3b4157-f6ec-6906-bd02-000000001800}
+ProcessId: 5396
+Image: C:\Window"
+10/31/2025,1,17,186,"Process Create:
+RuleName: -
+UtcTime: 2025-11-01 02:14:12.013
+ProcessGuid: {ff3b4157-6cf4-6905-4d02-000000001800}
+ProcessId: 1268
+Image: C:\Window"
